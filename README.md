@@ -2,6 +2,6 @@
 
 Live site: https://brandfisch.github.io/alleo-campus-prototype/
 
-- `/` — current prototype (bright daytime sky, official blue logo with a soft white glow)
-- `/a/` — Variant A: deeper cobalt sky, official blue logo, no glow
-- `/b/` — Variant B: current bright daytime sky, white sky logo, official blue logo in the header
+- `/` — chosen homepage: bright daytime sky, white sky logo, tagline "One platform for every space."
+- `/a/` — reference Variant A: deeper cobalt sky, official blue logo, no glow (earlier comparison, unchanged)
+- `/b/` — reference Variant B as first shown (white sky logo, earlier headline/eyebrow; unchanged)
